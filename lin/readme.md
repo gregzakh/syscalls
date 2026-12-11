@@ -15,7 +15,7 @@ Do not confuse this with
 man syscall
 ```
 They are different purpose (the latter is a generic function to invoke syscall from C).<br/>
-Details of the specific call
+Details of the specific call:
 ```bash
 man 2 <call>
 ```
