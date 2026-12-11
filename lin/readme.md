@@ -57,5 +57,5 @@ _start:
 ```
 Compile and run
 ```bash
-asm -f elf64 source.asm && ld -no-pie source.o && ./a.out ; echo "exit code $?" 
+nasm -f elf64 source.asm && ld -no-pie source.o && ./a.out ; echo "exit code $?" 
 ```
